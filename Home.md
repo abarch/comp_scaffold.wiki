@@ -1,1 +1,1 @@
-[[Meetings summaries]]
+[[Meeting summaries]]
