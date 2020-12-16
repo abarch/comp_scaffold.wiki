@@ -11,7 +11,7 @@ Write down the goals
 design sysML
 design data flow
 
-Maor and Pravin will discuss the design.
+Maor and Praveen will discuss the design.
 
 Hila
 wrote a draft about interviewing an expert. Asya suggested to build the interview with the concept of scaffolding in mind. 
@@ -20,3 +20,4 @@ Asya - drop articulation at the moment. better on the exactness of the playing. 
 Jason - it is good to have a wide list and see what the experts will tell us about it. 
 Asya - think about what is the correct performance and what is the progress.
  
+Asya and Praveen will continue to work on the procedure. 
