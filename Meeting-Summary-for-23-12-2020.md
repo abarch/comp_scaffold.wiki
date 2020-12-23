@@ -20,6 +20,7 @@
 > 3. Audio guidance - Yes/No
 > 4. Exoskeletal guidance - Yes/No
 > 5. Number of repetitions - 1 to as much time permits? This one should ideally be outside the orthogonal arrays.
+
 Noise for the experiments are as follows:
 > 1. Prior experience
 > 2. Disabilities
